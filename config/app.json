@@ -1,0 +1,59 @@
+{
+  "defaultLanguage": "mk",
+  "languages": [
+    "mk",
+    "en"
+  ],
+  "event": {
+    "id": "pilot-1",
+    "name": "TGM Pilot #1",
+    "date": "2027-01-30",
+    "venue": "Fictional Youth Centre, Skopje",
+    "contact": "pilot@tgm.example"
+  },
+  "ageGroups": [
+    {
+      "id": "U9",
+      "minAge": 6,
+      "maxAge": 8
+    },
+    {
+      "id": "U11",
+      "minAge": 9,
+      "maxAge": 10
+    },
+    {
+      "id": "U15",
+      "minAge": 11,
+      "maxAge": 14
+    }
+  ],
+  "games": [
+    {
+      "id": "dobble"
+    },
+    {
+      "id": "uno"
+    },
+    {
+      "id": "halli-galli"
+    }
+  ],
+  "consents": [
+    {
+      "id": "participation",
+      "required": true,
+      "version": "2026-12-v1"
+    },
+    {
+      "id": "photos",
+      "required": false,
+      "version": "2026-12-v1"
+    },
+    {
+      "id": "data_use",
+      "required": false,
+      "version": "2026-12-v1"
+    }
+  ]
+}
