@@ -1,0 +1,23 @@
+# Render Blueprint: Starter web service + 1 GB persistent disk for SQLite.
+# Free instances cannot attach disks, so plan must be a paid instance type (starter).
+services:
+  - type: web
+    name: tgm-registration
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DB_PATH
+        value: /var/data/tgm.db
+      - key: ORGANIZER_PASSWORD
+        sync: false   # Render asks you for this value when you create the service
+      - key: APP_SECRET
+        generateValue: true   # signs the 15-minute "verified" cookie and hashes one-time codes
+    disk:
+      name: tgm-data
+      mountPath: /var/data
+      sizeGB: 1

@@ -1,0 +1,18 @@
+{
+  "name": "tgm-registration",
+  "version": "1.0.0",
+  "description": "TGM pilot: guardian registration and consent",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "reset": "node -e \"require('fs').rmSync('data',{recursive:true,force:true})\" && echo Demo data reset"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
